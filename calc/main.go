@@ -29,7 +29,7 @@ func main() {
 	}
 }
 
-func calculateAndPrintValue(exp string) {
+func calculateAndPrintValue(exp string) error {
 	expOrigin := exp
 	exp = replaceChars(exp)
 	if (exp != expOrigin) {
@@ -41,7 +41,7 @@ func calculateAndPrintValue(exp string) {
 	} else {
 		fmt.Printf("%s\n", result)
 	}
-	return
+	return err
 }
 
 func replaceChars(exp string) string {
